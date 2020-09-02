@@ -1,3 +1,3 @@
 Welcome to the **Clima Flutter App** wiki!
 # Observations
-- This is first wiki
+- **Async** has to be declared on function if we have to use **await** keyword.
