@@ -8,4 +8,5 @@ Welcome to the **Clima Flutter App** wiki!
 - _**Exception Handling**_ : try { // do something } catch (e) { //catch an exception occured }
 - _**Alternative way**_  (using **Null Aware Operator** ) : "SomeVariable which can be Null OR Error"  ??  "Default Value"
 - throw 'String' -> will make an error in Logcat
-- Mixins are very useful as it is similar to interface 
+- **Mixins** are very useful as it is similar to interface 
+- **Status Code** From Response: 1xx(_Informational_) , 2xx(_Success_) , 3xx(_Redirection_) , 4xx(_Client Error_) , 5xx(_Server Error_)
