@@ -10,3 +10,4 @@ Welcome to the **Clima Flutter App** wiki!
 - throw 'String' -> will make an error in Logcat
 - **Mixins** are very useful as it is similar to interface 
 - **Status Code** From Response: 1xx(_Informational_) , 2xx(_Success_) , 3xx(_Redirection_) , 4xx(_Client Error_) , 5xx(_Server Error_)
+- var 'variabeName' = **decodeJSON**('HTTPResponsevariableName') -> returns _**dynamic**_ data type
